@@ -57,7 +57,7 @@ const Footer = () => {
                 <ul className="text-gray-600 dark:text-gray-400 font-medium">
                   <li className="mb-4">
                     <Link
-                      href="https://github.com/ShahinurAlamBhuiyan"
+                      href="https://github.com/abirraiyan"
                       className="hover:underline "
                     >
                       Github
@@ -95,15 +95,15 @@ const Footer = () => {
           <hr className="my-6 border-gray-200 sm:mx-auto dark:border-gray-700 lg:my-8" />
           <div className="sm:flex sm:items-center sm:justify-between">
             <span className="text-sm text-gray-500 sm:text-center dark:text-gray-400">
-              © 2023{" "}
+              © 2025{" "}
               <Link href="/" className="hover:underline">
-              techDis™
+              BugBusters™
               </Link>
               . All Rights Reserved.
             </span>
             <div className="flex mt-4 space-x-6 sm:justify-center sm:mt-0">
               <Link
-                href="https://facebook.com/shahin19sep"
+                href="https://www.facebook.com/raiyan.abir.9"
                 className="text-gray-500 hover:text-gray-900 dark:hover:text-white"
               >
                 <svg
@@ -153,7 +153,7 @@ const Footer = () => {
                 <span className="sr-only">Twitter page</span>
               </Link>
               <Link
-                href="https://github.com/ShahinurAlamBhuiyan"
+                href="https://github.com/abirraiyan"
                 className="text-gray-500 hover:text-gray-900 dark:hover:text-white"
               >
                 <svg
